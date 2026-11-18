@@ -1,57 +1,35 @@
-# Hi there, I'm Abdullah Zulfiqar! 👋
+# Abdullah Zulfiqar
 
-💻 **CS Student @ PUCIT | ⚙️ Systems Programming & Backend Engineering | 🐧 Open Source Contributor**
+**Backend & Systems Engineer** · Go · Python · C++ · Kubernetes  
+PUCIT CS (May 2027) · Lahore, Pakistan · Open to Remote (Any Time Zone)
 
-I am a Computer Science student at **PUCIT** with a strong passion for Operating Systems, Systems Programming, and Backend Architecture. I actively contribute to open-source OS kernels and have professional experience building scalable backend and fintech solutions.
-
-- 🌱 **I’m currently learning:** Kernel Architecture, Advanced File Systems, and Distributed System Design.
-- 🐧 **Daily Driver:** Arch Linux with **Hyprland** (Customized Dotfiles).
-- 💬 **Ask me about:** C/C++, Linux internals, Backend APIs, and Advanced Data Structures.
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Bash](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-
-### Backend & Frameworks
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-
-### Tools & DevOps
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-zulfiqar-7a4240287)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://abdullahzulfiqar.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:abdullahzulfiqar580@gmail.com)
 
 ---
 
-### 💼 **Freelance Software Developer**
-* **Android Security Research:** Analyzed compiled Android applications (Smali/Bytecode) to identify security checks. Implemented logic patches and re-signed binaries for custom client requirements.
-* **Fintech Integration:** Developed a Python-based backend module for **FBR (Federal Board of Revenue)** digital invoicing. Automated tax calculations and PDF generation integrated with MySQL.
+### Open Source Contributions
+
+| Project | Stack | Highlight |
+|---|---|---|
+| **[OpenKruise](https://github.com/openkruise/kruise/pull/2600)** (CNCF) | Go, Kubernetes | Fixed `CloneSet` `ProgressDeadlineExceeded` stuck across revisions + deterministic clock tests (**#2600 merged**) |
+| **[Haiku OS](https://review.haiku-os.org/q/owner:abdullahzulfiqar580@gmail.com)** (Btrfs Kernel) | C++, Kernel | Inline Zstd decompression ([10309](https://review.haiku-os.org/c/haiku/+/10309)), VFS error handling ([10263](https://review.haiku-os.org/c/haiku/+/10263)), `statvfs()` free-block accounting ([11258](https://review.haiku-os.org/c/haiku/+/11258)) (**3 merged**) |
+| **[OWASP ZAP](https://github.com/zaproxy/zap-extensions/pulls?q=author%3AAbdullahZulfiqar2005)** | Java, JUnit | Integration & parameterized tests for `.git` exposure detection + docs cleanup (**#7013, #7058, #6950 merged**) |
+| **[Keygate](https://github.com/tabloy/keygate/pulls?q=author%3AAbdullahZulfiqar2005)** | Go | Input validation hardening (**#145 merged**) & UTC renewal reminder fix (**#210 open**) |
+| **[OpenSSF OSS-CRS](https://github.com/ossf/oss-crs/pull/459)** | Docker, Buildx | Local Buildx image export (`--load`) (**#459 open**) |
 
 ---
 
-## 💻 Featured Projects
+### Featured Projects
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **Global Chat App** | A real-time chat platform supporting live messaging, JWT authentication, and room management. | Node.js, Socket.IO, React, MongoDB |
-| **Bus Tracking System** | University transport tracking app with live GPS updates. Reduced battery usage by 30% via scheduled syncing. | Flutter, FastAPI, Firebase |
-| **Data Analysis Web App** | A data pipeline tool for ingesting CSV/Excel files and performing server-side statistical analysis. | Django, Python, Pandas |
-| **Arch Hyprland Dots** | My personal configuration for a highly optimized, keyboard-centric Arch Linux workflow. | Bash, Hyprland, Wayland |
+- **[Qareen](https://github.com/AbdullahZulfiqar2005/Qareen)** — Local developer activity-memory & proposal assistant (`Go`, `Python`, `SQLite WAL/FTS5`, `systemd`, vector search).
+- **[Twin CLI](https://github.com/AbdullahZulfiqar2005/Twin)** — Agentic shell wrapper that captures stderr/stdout and packages windowed file context for LLM debugging (`Go`, published on [AUR](https://aur.archlinux.org/packages/twin-cli-git)).
+- **[FBR-DI-Software](https://github.com/AbdullahZulfiqar2005/FBR-DI-Software)** — FBR-compliant digital invoicing backend module (`Python`, `MySQL`).
 
 ---
 
-### 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](http://www.linkedin.com/in/abdullah-zulfiqar-7a4240287)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullahzulfiqar580@email.com)
+### Stack
+
+`Go` · `Python` · `C/C++` · `Java` · `FastAPI` · `Kubernetes` · `Docker` · `PostgreSQL` · `SQLite` · `Neo4j` · `Linux` · `GitHub Actions`
+
