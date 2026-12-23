@@ -10,7 +10,7 @@ BS Computer Science @ PUCIT (Expected May 2027) · Lahore, Pakistan (UTC+5) · O
 
 ---
 
-### Open Source Contributions (**14 Merged PRs** · CNCF · OS Kernel · Security)
+### Open Source Contributions (**20+ Merged PRs** · CNCF · OS Kernel · Security)
 
 | Project | Stack | Highlights |
 |---|---|---|
